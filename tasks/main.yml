@@ -27252,10 +27252,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_010572 | bool
   - configure_strategy | bool
@@ -27432,10 +27428,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_010571 | bool
   - configure_strategy | bool
@@ -27639,10 +27631,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040120 | bool
   - configure_strategy | bool
@@ -27852,10 +27840,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040122 | bool
   - configure_strategy | bool
@@ -28065,10 +28049,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040121 | bool
   - configure_strategy | bool
@@ -28234,10 +28214,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_010590 | bool
   - configure_strategy | bool
@@ -28432,10 +28408,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_010570 | bool
   - configure_strategy | bool
@@ -28885,10 +28857,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040123 | bool
   - configure_strategy | bool
@@ -29099,10 +29067,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040125 | bool
   - configure_strategy | bool
@@ -29317,10 +29281,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040124 | bool
   - configure_strategy | bool
@@ -29527,10 +29487,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040129 | bool
   - configure_strategy | bool
@@ -29735,10 +29691,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040131 | bool
   - configure_strategy | bool
@@ -29943,10 +29895,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040130 | bool
   - configure_strategy | bool
@@ -30151,10 +30099,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040126 | bool
   - configure_strategy | bool
@@ -30359,10 +30303,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040128 | bool
   - configure_strategy | bool
@@ -30567,10 +30507,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040127 | bool
   - configure_strategy | bool
@@ -30751,10 +30687,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040132 | bool
   - configure_strategy | bool
@@ -30929,10 +30861,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040134 | bool
   - configure_strategy | bool
@@ -31107,10 +31035,6 @@
     state: mounted
     fstype: '{{ mount_info.fstype | default('''') }}'
   register: mount_result
-  failed_when:
-  - mount_result is failed
-  - '''target is busy'' not in (mount_result.msg | default(''''))'
-  - '''already mounted'' not in (mount_result.msg | default(''''))'
   when:
   - DISA_STIG_RHEL_08_040133 | bool
   - configure_strategy | bool
