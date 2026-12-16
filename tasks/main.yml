@@ -18688,15 +18688,15 @@
 - name: Ensure System is Not Acting as a Network Sniffer - Disable promiscuous mode
   ansible.builtin.command:
     argv:
-    - ip
-    - link
-    - set
-    - dev
-    - '{{ (item.split('':'')[1] | trim).split(''@'')[0] }}'
-    - multicast
-    - 'off'
-    - promisc
-    - 'off'
+      - ip
+      - link
+      - set
+      - dev
+      - '{{ (item.split('':'')[1] | trim).split(''@'')[0] }}'
+      - multicast
+      - 'off'
+      - promisc
+      - 'off'
   changed_when: true
   loop: '{{ network_interfaces.stdout_lines }}'
   when:
